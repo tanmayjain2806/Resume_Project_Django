@@ -1,0 +1,20 @@
+html,body{
+    height:100%;
+}
+
+.container-fluid{
+    min-height:100%;
+}
+
+.i-color {
+  color: #ff5722; 
+}
+
+.ss-color {
+  color: #f8f9fa;
+  font-size: 14px;
+}
+
+.nav-link{
+  color:whitesmoke;
+}
